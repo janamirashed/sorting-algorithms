@@ -11,21 +11,8 @@
     <groupId>com.sorting</groupId>
     <artifactId>sorting</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>backend</name>
-    <description>backend</description>
-    <url/>
-    <licenses>
-        <license/>
-    </licenses>
-    <developers>
-        <developer/>
-    </developers>
-    <scm>
-        <connection/>
-        <developerConnection/>
-        <tag/>
-        <url/>
-    </scm>
+    <name>sorting-algorithms-backend</name>
+    <description>Spring Boot backend for sorting algorithm comparison and SSE visualization</description>
     <properties>
         <java.version>17</java.version>
     </properties>

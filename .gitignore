@@ -1,5 +1,6 @@
-# IntelliJ IDEA
+# IDE
 .idea/
+.vscode/
 *.iml
 *.iws
 *.ipr
