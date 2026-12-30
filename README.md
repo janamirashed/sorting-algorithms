@@ -30,10 +30,10 @@ Two modes in one application: a comparison mode that runs algorithms on large da
 
 ## Demo
 
-[![Watch the demo](frontend/public/assets/visualization-start.png)](https://github.com/janamirashed/sorting-algorithms/raw/main/frontend/public/assets/demo.mp4)
+https://github.com/user-attachments/assets/1c4175d5-b770-4e1c-8298-2917d0413b5b
 
 <p align="center">
-  <sub>Click the preview above to watch <code>frontend/public/assets/demo.mp4</code> &nbsp;·&nbsp; More screenshots in <a href="frontend/public/assets/"><code>frontend/public/assets/</code></a></sub>
+  <sub> More screenshots in <a href="frontend/public/assets/"><code>frontend/public/assets/</code></a></sub>
 </p>
 
 ## Features
